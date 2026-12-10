@@ -1,0 +1,19 @@
+# Measurements and analysis outputs
+**/input_files/
+**/rgb_inputs/
+**/color_outputs/
+**/recorded_spectra_outputs/
+**/error_results/
+**/error_output*/
+**/outputs/
+**/*recorded_spectra*
+**/*error_results*
+**/*error_comparison_summary*
+**/wrapping_something_luv_dkl_ml_luv_unique_target_spectra.csv
+
+# Archives and local Python files
+*.zip
+.venv*/
+**/__pycache__/
+*.py[cod]
+.DS_Store
