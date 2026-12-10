@@ -1,4 +1,4 @@
-# SampleTest Color Workflow
+# ML_color_cal_pipeline
 
 This package organizes the existing SampleTest scripts behind a desktop window. The original measurement, model, mapping, conversion, error, and plotting scripts are copied into `engine/` without edits. The added UI and workflow helpers only launch those scripts, arrange their files, and retain the IDs required for comparison.
 
